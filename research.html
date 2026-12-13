@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Keonwoo Koh</title>
+<meta name="description" content="Research projects of Keonwoo Koh on bus route design, urban rail network dependency, express stop patterns and transit passenger behaviour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Keonwoo Koh <span>· 고건우</span></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 class="page">Research</h1>
+  <p class="lede">Data-driven redesign of public transport networks under real operating constraints.</p>
+
+  <h2>Urban Rail Networks</h2>
+
+  <div class="project">
+    <h3>Inter-line dependency structures in the Seoul metropolitan railway network</h3>
+    <div class="meta">HKSTS 2026, Hong Kong · with S. Kim, Y. Seo and S. Choi</div>
+    <p>When a metropolitan rail line closes, journeys are lost in two ways: some can no longer be made at all, and
+      others take longer. Using GTFS data and route search in r5py, this study runs a journey-time-based
+      leave-one-out simulation over the 24 lines and 419,904 origin–destination pairs of the Seoul Metropolitan Area,
+      then adds conventional rail, high-speed rail and bus services to see how far each relieves that dependency.</p>
+    <ul>
+      <li>Lines through the city centre were little affected by disconnection but incurred substantial detour delay; peripheral lines showed the reverse.</li>
+      <li>Other rail modes did not appear to complement the metropolitan railway; buses complemented it but could not substitute for it.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>Optimizing express stop patterns on the Gyeongin Line</h3>
+    <div class="meta">Korean Society of ITS, Fall Conference 2026 · with S. Choi</div>
+    <p>Combining smart card tag records with train operation logs, I built a time-expanded network of the Gyeongin
+      Line (185 trains, 5,957 nodes, 12,627 links) and assigned 226,353 passengers as individual agents with
+      congestion costs. All 227,328 feasible stop patterns for 18 candidate stations were evaluated to fix the true
+      Pareto set, against which local search, NSGA-II and simulated annealing were benchmarked.</p>
+    <ul>
+      <li>12 of 19 Pareto solutions improved both measures, lowering travel cost by 0.94–1.71% and peak crowding by 0.12–6.75 percentage points against the current timetable.</li>
+      <li>NSGA-II recovered 97% of the Pareto set with about 4,530 evaluations, 2.0% of all candidates.</li>
+    </ul>
+  </div>
+
+  <h2>Bus Network Design</h2>
+
+  <div class="project">
+    <h3>Restructuring inter-regional bus routes: a two-phase route separation framework</h3>
+    <div class="meta"><em>Transport Policy</em> 190 (2027) · with W. Oh, H. Jo and S. Choi</div>
+    <p>Distance-Based Route Separation (DBRS) splits a long bus route into two zone-based sub-routes joined at a
+      mid-route transfer terminal, for settings with fleet caps and bans on standing passengers. Applied to
+      inter-regional routes between Suwon and Seoul with about 60,000 daily smart card trips:</p>
+    <ul>
+      <li>One-way operating time of the long-distance sub-route fell by 5.6% off-peak and 3.3% at peak.</li>
+      <li>With the existing fleet, the average peak load in the most congested zone fell by about 40%; under the adjusted timetable, corridor capacity per vehicle doubled.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>Designing public bus routes from parcel-level accessibility gaps</h3>
+    <div class="meta">Korean Society of Transportation, 95th Conference 2026 · poster</div>
+    <p>A reproducible framework that diagnoses public transit accessibility gaps at the land-parcel level with R5
+      routing and walking isochrones, groups demand with spatially constrained hierarchical clustering, and generates
+      subway-anchored public bus routes through multi-criteria selection. Applied to four districts of Seoul
+      (Eunpyeong, Seodaemun, Dongjak, Gwanak), it proposed 15 public bus routes covering about 270,000 residents.</p>
+  </div>
+
+  <h2>Passenger Behaviour &amp; Demand</h2>
+
+  <div class="project">
+    <h3>Fast-transfer and fast-exit car information and passenger behaviour</h3>
+    <div class="meta">In preparation · with Y. Seo (co-first author) and S. Choi</div>
+    <p>Seoul Metro began disclosing which car offers the quickest transfer or exit in 2022. Using 518,160 car-level
+      alighting observations from 54 transfer station-platforms on Lines 1–8, collected over 90 days in 2025, we
+      estimate with a hierarchical linear mixed model whether this information concentrates alighting onto a few cars.</p>
+  </div>
+
+  <div class="project">
+    <h3>Ridership determinants of metropolitan demand responsive transit</h3>
+    <div class="meta"><em>Journal of Korean Society of Transportation</em> 44(1), 2026 · co-author</div>
+    <p>A random-effects negative binomial model of stop-level boardings for Gyeonggi's metropolitan DRT service
+      (October 2023 – July 2025) shows that repeat users drive demand more than new users, and that bus transfer
+      access raises ridership — DRT works as a complement to existing transit rather than a competitor.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Keonwoo Koh · Department of Urban Planning and Engineering, Hanyang University, Seoul, Korea</div>
+</footer>
+</body>
+</html>
