@@ -72,6 +72,21 @@ p { margin: 0 0 14px; }
 
 footer { margin-top: 56px; color: var(--muted); font-size: .85rem; }
 
+/* v1.11: EN / 日本語 toggle (about page only) + Japanese type */
+nav li.lang { margin-left: auto; display: flex; border: 1px solid var(--navy); border-radius: 3px; overflow: hidden; font-size: .85rem; line-height: 1; }
+nav li.lang a, nav li.lang span { padding: 6px 10px 4px; }
+nav li.lang a { color: var(--navy); }
+nav li.lang a:hover { background: #eef3f9; text-decoration: none; }
+nav li.lang span[aria-current] { background: var(--navy); color: #fff; font-weight: 600; }
+nav ul { align-items: center; }
+
+html:lang(ja) body { font-family: "Overpass", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; line-height: 1.8; }
+html:lang(ja) .rows { grid-template-columns: 12rem 1fr; }
+.who span span { display: inline; margin: 0; font-size: inherit; }
+html:lang(ja) .news { grid-template-columns: 7rem 1fr; }
+@media (max-width: 520px) { html:lang(ja) .rows, html:lang(ja) .news { grid-template-columns: 1fr; } }
+[lang="ko"] { font-family: "Overpass", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; }
+
 @media (max-width: 820px) {
   .layout { grid-template-columns: 1fr; gap: 28px; padding: 28px 20px 48px; }
   .profile { position: static; display: grid; grid-template-columns: 120px 1fr; gap: 0 18px; align-items: start; }

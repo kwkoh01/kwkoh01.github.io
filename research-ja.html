@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究 — Keonwoo Koh</title>
+<meta name="description" content="コ・ゴンウ（Keonwoo Koh）の研究：都市鉄道ネットワーク、バスネットワーク設計、利用者行動と需要。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400;0,600;0,800;1,400&family=Noto+Sans+JP:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="en" href="https://kwkoh01.github.io/research.html">
+<link rel="alternate" hreflang="ja" href="https://kwkoh01.github.io/research-ja.html">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<aside class="profile">
+  <img src="assets/photo.jpg" alt="学会でポスター発表をするコ・ゴンウ" width="260" height="325">
+  <p class="who"><a href="index-ja.html" lang="en">Keonwoo Koh</a><span>コ・ゴンウ（<span lang="ko">고건우</span>）</span></p>
+  <p class="aff">漢陽大学校 大学院<br>都市工学科 修士課程<br>韓国・ソウル</p>
+  <ul class="links">
+    <li><a href="mailto:kwkoh01@hanyang.ac.kr">kwkoh01@hanyang.ac.kr</a></li>
+    <li><a href="https://orcid.org/0009-0001-9689-0743">ORCID</a></li>
+    <li><a href="https://www.linkedin.com/in/kwkoh01">LinkedIn</a></li>
+  </ul>
+</aside>
+<div class="content">
+<nav aria-label="メイン"><ul><li><a href="index-ja.html">ホーム</a></li><li><a href="about-ja.html">自己紹介</a></li><li><a href="research-ja.html" aria-current="page">研究</a></li><li><a href="publications-ja.html">業績</a></li><li class="lang"><a href="research.html" lang="en" hreflang="en">EN</a><span aria-current="true">日本語</span></li></ul></nav>
+<main>
+<h1>研究</h1>
+  <p>実際の運行制約を踏まえた、データに基づく公共交通ネットワークの再設計に取り組んでいます。</p>
+
+  <h2>都市鉄道ネットワーク</h2>
+
+  <div class="project">
+    <h3>ソウル首都圏鉄道ネットワークにおける路線間依存構造</h3>
+    <p class="meta">HKSTS 2026（香港）にて発表。共著：S. Kim, Y. Seo, S. Choi。初期版は韓国ITS学会 2026年春季学術大会で優秀論文賞を受賞。</p>
+    <p>首都圏の鉄道路線が運休すると、移動は二つの形で失われます。一部の移動はまったくできなくなり、ほかの移動は所要時間が長くなります。本研究では GTFS データと r5py による経路探索を用い、ソウル首都圏の24路線・419,904 OD ペアを対象に所要時間ベースの leave-one-out シミュレーションを行い、さらに一般鉄道・高速鉄道・バスを加えて、それぞれがこの依存をどこまで緩和するかを検証しました。</p>
+    <ul>
+      <li>都心部を通る路線は、途絶による影響は小さい一方で迂回による遅延が大きく、周辺部の路線は逆の傾向を示しました。</li>
+      <li>ほかの鉄道手段は首都圏鉄道を補完しているとは言えず、バスは補完するものの代替にはなりませんでした。</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>京仁線における急行停車パターンの最適化</h3>
+    <p class="meta">韓国ITS学会 2026年秋季学術大会。共著：S. Choi。</p>
+    <p>交通カードのタッチ記録と列車運行記録を組み合わせて京仁線の時間展開ネットワーク（列車185本、ノード5,957、リンク12,627）を構築し、 226,353人の乗客を混雑コストを考慮した個別エージェントとして配分しました。候補18駅について実行可能な227,328通りの停車パターンをすべて評価して真のパレート集合を確定し、局所探索・NSGA-II・焼きなまし法の性能を比較しました。</p>
+    <ul>
+      <li>19個のパレート解のうち12個は両指標を同時に改善し、現行ダイヤに比べて旅行コストを0.94～1.71%、ピーク時の混雑率を0.12～6.75ポイント低減しました。</li>
+      <li>NSGA-II は全候補の2.0%にあたる約4,530回の評価で、パレート集合の97%を再現しました。</li>
+    </ul>
+  </div>
+
+  <h2>バスネットワーク設計</h2>
+
+  <div class="project">
+    <h3>広域バス路線の再編：二段階路線分離フレームワーク</h3>
+    <p class="meta"><i>Transport Policy</i> 190（2027）に掲載。共著：W. Oh, H. Jo, S. Choi。</p>
+    <p>距離基準路線分離（DBRS）は、長いバス路線を途中の乗換ターミナルで接続する二つのゾーン別路線に分割する手法で、車両数の上限や立ち席禁止がある状況を想定しています。1日約6万件の交通カード利用がある水原–ソウル間の広域路線に適用した結果は次のとおりです。</p>
+    <ul>
+      <li>長距離側路線の片道運行時間は、オフピークで5.6%、ピーク時で3.3%短縮しました。</li>
+      <li>既存の車両数のままで、最も混雑するゾーンのピーク時平均乗車人員は約40%減少し、調整後のダイヤでは車両1台あたりの回廊輸送力が2倍になりました。</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>区画単位のアクセシビリティ空白に基づく公営バス路線の設計</h3>
+    <p class="meta">大韓交通学会 第95回学術発表会（2026）ポスター発表。共著：S. Choi。優秀論文発表賞。</p>
+    <p>R5 による経路探索と徒歩到達圏を用いて公共交通アクセシビリティの空白を土地区画単位で診断し、空間制約付き階層クラスタリングで需要をまとめ、多基準選定によって地下鉄駅を起点とする公営バス路線を生成する、再現可能なフレームワークです。ソウル市の4区（恩平・西大門・銅雀・冠岳）に適用し、約27万人をカバーする15路線を提案しました。</p>
+  </div>
+
+  <h2>利用者行動と需要</h2>
+
+  <div class="project">
+    <h3>乗換・出口便利車両の案内情報と乗客行動</h3>
+    <p class="meta">準備中。共著：Y. Seo（共同筆頭著者）、S. Choi。</p>
+    <p>ソウル交通公社は2022年から、乗り換えや出口に最も近い車両の案内を始めました。2025年の90日間に1～8号線の乗換駅54ホームで収集した車両別降車データ518,160件を用い、この情報が降車を一部の車両に集中させているかを階層線形混合モデルで推定しています。</p>
+  </div>
+
+  <div class="project">
+    <h3>首都圏デマンド交通（DRT）の利用者数の決定要因</h3>
+    <p class="meta"><i>Journal of Korean Society of Transportation</i> 44(1)（2026）に掲載。共著者として参加。</p>
+    <p>京畿道の広域DRTサービス（2023年10月～2025年7月）の停留所別乗車数をランダム効果負の二項モデルで分析しました。新規利用者よりもリピーターが需要を牽引していること、またバスへの乗り換えのしやすさが利用者数を高めることから、 DRTは既存の公共交通と競合するのではなく、それを補完する役割を果たしていることが分かりました。</p>
+  </div>
+</main>
+<footer>最終更新：2026年12月</footer>
+</div>
+</div>
+</body>
+</html>
