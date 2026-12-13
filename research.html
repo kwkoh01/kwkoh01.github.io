@@ -4,36 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research — Keonwoo Koh</title>
-<meta name="description" content="Research projects of Keonwoo Koh on bus route design, urban rail network dependency, express stop patterns and transit passenger behaviour.">
+<meta name="description" content="Research projects of Keonwoo Koh on bus route design, urban rail networks, express stop patterns and transit passenger behaviour.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="index.html">Keonwoo Koh <span>· 고건우</span></a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Me</a></li>
-        <li><a href="research.html" aria-current="page">Research</a></li>
-        <li><a href="publications.html">Publications</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+<div class="layout">
+<aside class="profile">
+  <img src="assets/photo.jpg" alt="Keonwoo Koh presenting a poster at a conference" width="260" height="325">
+  <p class="who"><a href="index.html">Keonwoo Koh</a><span lang="ko">고건우</span></p>
+  <p class="aff">M.S. student<br>Urban Planning and Engineering<br>Hanyang University, Seoul</p>
+  <ul class="links">
+    <li><a href="mailto:kwkoh01@hanyang.ac.kr">kwkoh01@hanyang.ac.kr</a></li>
+    <li><a href="https://orcid.org/0009-0001-9689-0743">ORCID</a></li>
+  </ul>
+</aside>
+<div class="content">
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About me</a></li><li><a href="research.html" aria-current="page">Research</a></li><li><a href="publications.html">Publications</a></li></ul></nav>
+<main>
+<h1>Research</h1>
+  <p>Data-driven redesign of public transport networks under real operating constraints.</p>
 
-<main class="wrap">
-  <h1 class="page">Research</h1>
-  <p class="lede">Data-driven redesign of public transport networks under real operating constraints.</p>
-
-  <h2>Urban Rail Networks</h2>
+  <h2>Urban rail networks</h2>
 
   <div class="project">
     <h3>Inter-line dependency structures in the Seoul metropolitan railway network</h3>
-    <div class="meta">HKSTS 2026, Hong Kong · with S. Kim, Y. Seo and S. Choi</div>
+    <p class="meta">Presented at HKSTS 2026, Hong Kong, with S. Kim, Y. Seo and S. Choi. An earlier version won the Best Paper Award at the 2026 KITS Spring Conference.</p>
     <p>When a metropolitan rail line closes, journeys are lost in two ways: some can no longer be made at all, and
       others take longer. Using GTFS data and route search in r5py, this study runs a journey-time-based
       leave-one-out simulation over the 24 lines and 419,904 origin–destination pairs of the Seoul Metropolitan Area,
@@ -45,8 +43,8 @@
   </div>
 
   <div class="project">
-    <h3>Optimizing express stop patterns on the Gyeongin Line</h3>
-    <div class="meta">Korean Society of ITS, Fall Conference 2026 · with S. Choi</div>
+    <h3>Optimising express stop patterns on the Gyeongin Line</h3>
+    <p class="meta">Korean Society of ITS, Fall Conference 2026, with S. Choi.</p>
     <p>Combining smart card tag records with train operation logs, I built a time-expanded network of the Gyeongin
       Line (185 trains, 5,957 nodes, 12,627 links) and assigned 226,353 passengers as individual agents with
       congestion costs. All 227,328 feasible stop patterns for 18 candidate stations were evaluated to fix the true
@@ -57,11 +55,11 @@
     </ul>
   </div>
 
-  <h2>Bus Network Design</h2>
+  <h2>Bus network design</h2>
 
   <div class="project">
     <h3>Restructuring inter-regional bus routes: a two-phase route separation framework</h3>
-    <div class="meta"><em>Transport Policy</em> 190 (2027) · with W. Oh, H. Jo and S. Choi</div>
+    <p class="meta">Published in <i>Transport Policy</i> 190 (2027), with W. Oh, H. Jo and S. Choi.</p>
     <p>Distance-Based Route Separation (DBRS) splits a long bus route into two zone-based sub-routes joined at a
       mid-route transfer terminal, for settings with fleet caps and bans on standing passengers. Applied to
       inter-regional routes between Suwon and Seoul with about 60,000 daily smart card trips:</p>
@@ -73,18 +71,18 @@
 
   <div class="project">
     <h3>Designing public bus routes from parcel-level accessibility gaps</h3>
-    <div class="meta">Korean Society of Transportation, 95th Conference 2026 · poster</div>
+    <p class="meta">Poster at the 95th Conference of the Korean Society of Transportation, 2026, with S. Choi. Outstanding Paper Presentation Award.</p>
     <p>A reproducible framework that diagnoses public transit accessibility gaps at the land-parcel level with R5
       routing and walking isochrones, groups demand with spatially constrained hierarchical clustering, and generates
       subway-anchored public bus routes through multi-criteria selection. Applied to four districts of Seoul
       (Eunpyeong, Seodaemun, Dongjak, Gwanak), it proposed 15 public bus routes covering about 270,000 residents.</p>
   </div>
 
-  <h2>Passenger Behaviour &amp; Demand</h2>
+  <h2>Passenger behaviour and demand</h2>
 
   <div class="project">
     <h3>Fast-transfer and fast-exit car information and passenger behaviour</h3>
-    <div class="meta">In preparation · with Y. Seo (co-first author) and S. Choi</div>
+    <p class="meta">In preparation, with Y. Seo (co-first author) and S. Choi.</p>
     <p>Seoul Metro began disclosing which car offers the quickest transfer or exit in 2022. Using 518,160 car-level
       alighting observations from 54 transfer station-platforms on Lines 1–8, collected over 90 days in 2025, we
       estimate with a hierarchical linear mixed model whether this information concentrates alighting onto a few cars.</p>
@@ -92,15 +90,14 @@
 
   <div class="project">
     <h3>Ridership determinants of metropolitan demand responsive transit</h3>
-    <div class="meta"><em>Journal of Korean Society of Transportation</em> 44(1), 2026 · co-author</div>
+    <p class="meta">Published in <i>Journal of Korean Society of Transportation</i> 44(1), 2026, as co-author.</p>
     <p>A random-effects negative binomial model of stop-level boardings for Gyeonggi's metropolitan DRT service
-      (October 2023 – July 2025) shows that repeat users drive demand more than new users, and that bus transfer
-      access raises ridership — DRT works as a complement to existing transit rather than a competitor.</p>
+      (October 2023 to July 2025) shows that repeat users drive demand more than new users, and that bus transfer
+      access raises ridership, so DRT works as a complement to existing transit rather than a competitor.</p>
   </div>
 </main>
-
-<footer>
-  <div class="wrap">© 2026 Keonwoo Koh · Department of Urban Planning and Engineering, Hanyang University, Seoul, Korea</div>
-</footer>
+<footer>Last updated December 2026.</footer>
+</div>
+</div>
 </body>
 </html>
